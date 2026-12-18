@@ -11,22 +11,15 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Makiki69&theme=tokyonight&hide_border=true&include_all_commits=true&show_icons=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Makiki69&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub Stats" />
 
 <br/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Makiki69&theme=tokyonight&hide_border=true&layout=compact&langs_count=8)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Makiki69&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Top Programming Languages" />
 
 <br/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Makiki69&theme=tokyonight&hide_border=true)
-
-<br/>
-
-### 👀 Profile Visitors
-
-[![Profile Views](https://visitcount.itsvg.in/api?id=Makiki69&icon=0&color=6)](https://visitcount.itsvg.in)
+<img src="https://streak-stats.demolab.com?user=Makiki69&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
